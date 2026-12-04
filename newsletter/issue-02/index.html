@@ -1,369 +1,241 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JNNP Robotics Innovators Club</title>
-<meta name="description" content="Robotics and innovation club at Jeremiah Nyaga National Polytechnic, Kenya. We build robotics, AI, IoT and embedded systems projects.">
-<meta property="og:title" content="JNNP Robotics Innovators Club">
-<meta property="og:description" content="Invent, Innovate, Automate, Dominate. Robotics, AI, IoT and embedded systems at Jeremiah Nyaga National Polytechnic, Kenya.">
-<meta property="og:image" content="assets/img/robot-hero.jpg">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#0b1220; --ink-2:#121c30; --blue:#2f6bff; --blue-2:#5b8cff; --steel:#c7d0dd;
-  --bg:#f5f7fa; --card:#ffffff; --text:#1b2333; --muted:#5b6578; --line:#e3e8ef;
-  --radius:16px; --max:1120px;
-}
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="JNNP Robotics Innovators Club newsletter, Issue 02, December 2026"><meta charset='utf-8'><title>JNNP Robotics Newsletter Issue 02</title><style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;src:url('../../fonts/montserrat-latin-500-normal.woff2')}@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;src:url('../../fonts/montserrat-latin-700-normal.woff2')}@font-face{font-family:'Montserrat';font-style:normal;font-weight:800;src:url('../../fonts/montserrat-latin-800-normal.woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;src:url('../../fonts/inter-latin-400-normal.woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;src:url('../../fonts/inter-latin-600-normal.woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;src:url('../../fonts/inter-latin-700-normal.woff2')}@font-face{font-family:'Serif';font-style:normal;font-weight:400;src:url('../../fonts/source-serif-4-latin-400-normal.woff2')}@font-face{font-family:'Serif';font-style:normal;font-weight:600;src:url('../../fonts/source-serif-4-latin-600-normal.woff2')}@font-face{font-family:'Serif';font-style:italic;font-weight:400;src:url('../../fonts/source-serif-4-latin-400-italic.woff2')}
+:root{--navy:#0B1F3A;--blue:#1E6FD9;--green:#23A846;--lime:#2DBE4E;--ink:#1d232b;--ink2:#56606c;--bg:#F3F5F8;--line:#dfe3e8}
+@page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:17px}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;color:var(--ink)}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
-h3{font-size:20px;margin-bottom:6px}
-section{padding:88px 0}
-.eyebrow{color:var(--blue);margin-bottom:10px;display:block}
-.lead{color:var(--muted);max-width:680px;font-size:18px}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:#fff}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.pad{padding:0 13mm}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:6mm 13mm 0;font-family:'Montserrat';font-size:8.5pt;font-weight:700;letter-spacing:.08em;color:var(--ink2);text-transform:uppercase}
+.topbar .t{color:var(--blue)}
+.runhead{border-bottom:2px solid var(--navy);margin:3mm 13mm 0}
+h2.sec{font-family:'Montserrat';font-weight:800;font-size:22pt;color:var(--navy);line-height:1.1;margin:5mm 0 1mm}
+.kicker{font-family:'Montserrat';font-weight:700;font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.dek{font-family:'Serif';font-style:italic;font-size:11.5pt;color:var(--ink2);margin-bottom:4mm;line-height:1.4}
+p{font-family:'Serif';font-size:10pt;line-height:1.48;margin-bottom:2.6mm;text-align:left}
+h3{font-family:'Montserrat';font-weight:700;font-size:11.5pt;color:var(--navy);margin:3mm 0 1.5mm}
+.cols2{column-count:2;column-gap:7mm}
+.cols2 p{break-inside:auto}
+figure{margin:0 0 3mm;break-inside:avoid}
+figure img{width:100%;display:block;border-radius:3px;object-fit:cover}
+figcaption{font-family:'Inter';font-size:7.6pt;color:var(--ink2);line-height:1.35;margin-top:1.3mm}
+figcaption b{color:var(--ink)}
+.foot{position:absolute;bottom:6mm;left:13mm;right:13mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--ink2);border-top:1px solid var(--line);padding-top:2mm}
+.pull{font-family:'Montserrat';font-weight:700;font-size:13pt;color:var(--blue);line-height:1.3;border-left:4px solid var(--green);padding:1mm 0 1mm 4mm;margin:3mm 0 4mm;break-inside:avoid}
+.box{background:var(--bg);border-radius:5px;padding:4mm 5mm;break-inside:avoid}
+.box h3{margin-top:0}
+.tag{display:inline-block;font-family:'Montserrat';font-weight:700;font-size:7.5pt;letter-spacing:.06em;color:#fff;background:var(--blue);padding:1mm 2.5mm;border-radius:20px}
+ul.clean{list-style:none}
+ul.clean li{font-size:9.4pt;line-height:1.45;padding:1.4mm 0;border-bottom:1px solid var(--line);display:flex;gap:3mm}
+ul.clean li:last-child{border-bottom:none}
+.num{font-family:'Montserrat';font-weight:800;color:var(--green);min-width:7mm}
+/* cover */
+.mast{background:var(--navy);color:#fff;padding:7mm 13mm 6mm;display:flex;align-items:center;gap:6mm}
+.mast img{height:27mm;border-radius:4px}
+.mast .name{font-family:'Montserrat';font-weight:800;font-size:25pt;line-height:1}
+.mast .name span{color:var(--lime)}
+.mast .sub{font-family:'Montserrat';font-weight:500;font-size:9pt;letter-spacing:.12em;text-transform:uppercase;color:#b9c6da;margin-top:2mm}
+.mast .issue{margin-left:auto;text-align:right;font-family:'Montserrat';font-weight:700;font-size:9pt;color:#b9c6da;line-height:1.5}
+.mast .issue b{display:block;font-size:15pt;color:#fff}
+.hero{position:relative;height:99mm}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero .ov{position:absolute;left:0;right:0;bottom:0;padding:16mm 13mm 6mm;background:linear-gradient(0deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.75) 55%,rgba(11,31,58,0) 100%);color:#fff}
+.hero h1{font-family:'Montserrat';font-weight:800;font-size:23pt;line-height:1.12;max-width:165mm}
+.hero .lede{font-family:'Inter';font-size:10.5pt;color:#fff;font-weight:600;margin-top:3mm;max-width:160mm;line-height:1.45;border-left:4px solid #2DBE4E;padding:1mm 0 1mm 4mm;text-shadow:0 1px 3px rgba(0,0,0,.9)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);background:var(--bg);border-bottom:3px solid var(--green)}
+.stat{padding:3.5mm 3mm;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat .n{font-family:'Montserrat';font-weight:800;font-size:19pt;color:var(--navy);line-height:1}
+.stat .l{font-size:7.4pt;color:var(--ink2);margin-top:1.3mm;line-height:1.25}
+.coverbody{display:grid;grid-template-columns:1.35fr 1fr;gap:8mm;padding:5mm 13mm 0}
+.toc li{list-style:none;display:flex;justify-content:space-between;gap:3mm;font-size:9.2pt;padding:1.7mm 0;border-bottom:1px dotted #c5ccd5}
+.toc li b{font-family:'Montserrat';color:var(--blue)}
+.sig{font-family:'Inter';font-size:8.6pt;color:var(--ink2);margin-top:1mm}
+.sig b{color:var(--ink);font-weight:600}
+/* results table */
+table.res{width:100%;border-collapse:collapse;font-size:8.8pt}
+table.res th{background:var(--navy);color:#fff;text-align:left;font-family:'Montserrat';font-weight:700;font-size:8pt;padding:2mm 2.5mm}
+table.res td{padding:2mm 2.5mm;border-bottom:1px solid var(--line);vertical-align:top}
+table.res td.r{font-family:'Montserrat';font-weight:700;color:var(--green)}
+.bars .row{display:grid;grid-template-columns:36mm 1fr 10mm;align-items:center;gap:2mm;font-size:7.8pt;margin:0.8mm 0}
+.bars .track{background:#e6e9ee;height:3.6mm;border-radius:0 2px 2px 0}
+.bars .fill{height:100%;background:#b9c1cc;border-radius:0 2px 2px 0}
+.bars .me .fill{background:var(--blue)} .bars .me{font-weight:700}
+.bars .v{text-align:right;font-weight:600}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.member{background:var(--bg);border-radius:5px;padding:3mm;border-top:3px solid var(--blue)}
+.member .nm{font-family:'Montserrat';font-weight:700;font-size:9pt;color:var(--navy);line-height:1.2}
+.member .rl{font-size:7.8pt;color:var(--ink2);margin-top:1mm;line-height:1.3}
+.join{background:var(--navy);color:#fff;border-radius:6px;padding:5mm 6mm;display:grid;grid-template-columns:1fr 29mm 23mm 23mm;gap:4mm;align-items:center}
+.join h3{color:#fff;font-size:15pt;margin:0 0 1.5mm}
+.join p{color:#dbe4f0;font-family:'Inter';font-size:9pt;line-height:1.45;margin-bottom:1.5mm}
+.join .pill{display:inline-block;background:var(--lime);color:var(--navy);font-family:'Montserrat';font-weight:800;font-size:8pt;padding:1.2mm 3mm;border-radius:20px;margin:0 1.5mm 1.5mm 0}
+.join img{width:100%;background:#fff;padding:1.5mm;border-radius:4px}
 
-/* nav */
-header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;font-size:17px}
-.brand img{width:40px;height:40px}
-.links{display:flex;gap:26px;list-style:none}
-.links a{color:#c9d3e6;text-decoration:none;font-size:15px}
-.links a:hover{color:#fff}
-.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:10px;padding:8px 12px;font-size:15px}
-
-/* hero */
-.hero{background:radial-gradient(1200px 500px at 80% 0%,#1d3c8f 0%,transparent 60%),var(--ink);color:#fff;padding:72px 0 90px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero h1{color:#fff;font-size:clamp(38px,6vw,64px);margin:14px 0 18px}
-.hero h1 span{color:var(--blue-2)}
-.hero p{color:#b9c4d8;font-size:18px;max-width:540px}
-.motto{display:inline-flex;gap:10px;flex-wrap:wrap;color:#9fb6ff}
-.motto b{color:#fff;font-weight:500}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--blue);color:#fff}
-.btn-primary:hover{background:#255ce6}
-.btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff}
-.btn-dark{background:var(--ink);color:#fff}
-.hero-img{position:relative}
-.hero-img img{border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.hero-badge{position:absolute;left:-18px;bottom:-18px;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
-.hero-badge strong{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:20px}
-.hero-badge small{color:var(--muted);font-size:13px}
-
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-46px;position:relative;z-index:2}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
-.stat strong{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:32px;color:var(--ink);display:block;line-height:1.1}
-.stat span{color:var(--muted);font-size:14px}
-
-/* about */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.pill{background:#e8eefc;color:#1f4fd1;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
-.timeline{list-style:none;border-left:2px solid var(--line);padding-left:24px}
-.timeline li{position:relative;padding-bottom:22px}
-.timeline li:before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #dfe8ff}
-.timeline .yr{font-family:"JetBrains Mono";font-size:13px;color:var(--blue)}
-.timeline p{color:var(--muted);font-size:15.5px}
-
-/* achievements */
-.ach{background:var(--ink);color:#fff}
-.ach h2{color:#fff}
-.ach .lead{color:#aab6cc}
-.ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
-.ach-card{background:var(--ink-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:22px}
-.ach-card .rank{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:26px;font-weight:700;color:#fff}
-.ach-card .rank em{font-style:normal;color:var(--blue-2)}
-.ach-card .what{color:#dbe3f3;font-weight:500;margin:4px 0 8px}
-.ach-card .where{color:#93a0b8;font-size:14px}
-.ach-card.top{background:linear-gradient(135deg,#1b3a92,#2f6bff);border:none}
-.ach-card.top .where{color:#d6e1ff}
-
-/* project */
-.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-top:36px}
-.feature img{border-radius:var(--radius)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
-.chip{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 10px;font-size:13.5px;color:var(--text)}
-.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.step img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.step div{padding:14px 16px}
-.step .n{color:var(--blue)}
-.step p{color:var(--muted);font-size:14.5px}
-
-/* next */
-.next-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
-.next{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.next .ic{width:42px;height:42px;border-radius:12px;background:#e8eefc;display:grid;place-items:center;margin-bottom:12px;font-size:20px}
-.next p{color:var(--muted);font-size:15px}
-
-/* team */
-.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
-.person{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:left}
-.av{width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;margin-bottom:14px}
-.person h3{font-size:17px}
-.person p{color:var(--muted);font-size:14px}
-.lead-row{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
-.lead-row .person{display:flex;gap:16px;align-items:center}
-.lead-row .av{margin:0;background:var(--blue);flex:none}
-
-/* publications */
-.pub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}
-.pub{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px}
-.pub .tag{align-self:flex-start;background:#fff4e0;color:#9a5b00;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
-.pub .tag.live{background:#e3f7ea;color:#1c7a3d}
-.pub p{color:var(--muted);font-size:15px}
-.pub a.more{margin-top:auto;color:var(--blue);font-weight:600;text-decoration:none}
-
-/* partners */
-.partners{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
-.partner{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 20px}
-.partner strong{display:block;color:var(--ink)}
-.partner span{color:var(--muted);font-size:14px}
-
-/* join */
-.join{background:linear-gradient(135deg,#1b3a92,#2f6bff);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center}
-.join h2{color:#fff}
-.join p{color:#dbe5ff}
-.join .btn-primary{background:#fff;color:var(--ink)}
-
-footer{background:var(--ink);color:#93a0b8;padding:48px 0;margin-top:0;font-size:15px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.foot a{color:#dbe3f3;text-decoration:none;margin-right:18px}
-.foot a:hover{color:#fff}
-
-@media (max-width:900px){
-  .hero-grid,.two,.feature,.join{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .ach-grid,.journey,.next-grid{grid-template-columns:1fr 1fr}
-  .team-grid{grid-template-columns:1fr 1fr}
-  .hero-badge{left:12px}
-  .join{padding:36px 24px}
+@media screen{
+ body{background:#e9edf2}
+ .page{margin:18px auto;box-shadow:0 4px 24px rgba(11,31,58,.15);border-radius:4px}
+ .sitebar{position:sticky;top:0;z-index:9;background:#0B1F3A;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;font-family:'Inter',sans-serif;font-size:14px}
+ .sitebar a{color:#fff;text-decoration:none;font-weight:600}
+ .sitebar .dl{background:#2DBE4E;color:#0B1F3A;padding:6px 12px;border-radius:6px;white-space:nowrap}
 }
-@media (max-width:760px){
-  .links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:8px 20px 16px}
-  .links.open{display:flex}
-  .links a{display:block;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06)}
-  .menu-btn{display:block}
+@media screen and (max-width:820px){
+ .page{width:auto!important;height:auto!important;margin:12px 10px;overflow:visible}
+ .pad,.topbar{padding-left:16px!important;padding-right:16px!important}
+ .runhead{margin-left:16px;margin-right:16px}
+ [style*="grid-template-columns"],.cols2,.stats,.bars{display:block!important;columns:auto!important}
+ [style*="grid-template-columns"]>*{margin-bottom:12px}
+ .stats{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px}
+ img{max-width:100%}
+ figure img,img[style*="height"]{height:auto!important;max-height:none!important}
+ .hero{height:auto!important}
+ .hero img{height:240px!important}
+ .hero .ov{position:relative!important;padding:16px!important}
+ .foot{position:static!important;margin:16px;flex-wrap:wrap;gap:4px}
+ .join img{width:120px!important}
+ p,li,.dek{font-size:16px!important;line-height:1.55!important}
+ figcaption{font-size:13px!important}
+ h2.sec{font-size:24px!important}
+ .hero h1{font-size:24px!important}
+ table{font-size:14px!important}
+ .coverbody{display:block!important;padding:16px!important}
+ .mast{flex-wrap:wrap;padding:14px 16px!important;gap:10px!important}
+ .mast img{height:56px!important}
+ .mast .name{font-size:24px!important}
+ .mast .issue{margin-left:0!important;text-align:left!important}
+ .join{display:flex!important;flex-wrap:wrap;gap:12px!important;padding:14px!important}
+ .join>*:first-child{flex:1 1 100%}
+ .join>div[style*="text-align:center"]{flex:1 1 28%}
+ .join img{width:100%!important;max-width:110px}
 }
-@media (max-width:560px){
-  section{padding:64px 0}
-  .ach-grid,.journey,.next-grid,.pub-grid,.lead-row{grid-template-columns:1fr}
-  .team-grid{grid-template-columns:1fr 1fr}
-  .stat strong{font-size:26px}
-}
-</style>
-</head>
-<body>
-
-<header>
-  <nav class="wrap nav">
-    <a class="brand" href="#top"><img src="assets/img/logo.png" alt="JNNP Robotics Innovators Club logo">JNNP Robotics Innovators</a>
-    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
-    <ul class="links" onclick="this.classList.remove('open')">
-      <li><a href="#about">About</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#team">Team</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#join">Join</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main id="top">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="mono motto"><b>Invent</b>·<b>Innovate</b>·<b>Automate</b>·<b>Dominate</b></span>
-      <h1>Engineering ideas into <span>real-world solutions</span></h1>
-      <p>We are the robotics and innovation club of Jeremiah Nyaga National Polytechnic in Embu, Kenya. We design and build innovative solutions in robotics, artificial intelligence, IoT and embedded systems, from the first idea to a working product.</p>
-      <div class="btns">
-        <a class="btn btn-primary" href="https://www.hackster.io/jnnp-robotics-innovators/autonomous-waste-sorting-robot-with-ros-2-lidar-and-ai-7611e7" target="_blank" rel="noopener">See our robot →</a>
-        <a class="btn btn-ghost" href="#join">Join the club</a>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="assets/img/robot-hero.jpg" alt="The club's autonomous waste-sorting robot with LiDAR and a lift-and-dump bin">
-      <div class="hero-badge"><strong>1st place</strong><small>Semi-autonomous navigation · Robotics Dojo 2026</small></div>
-    </div>
-  </div>
-</section>
-
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><strong>2008</strong><span>Robotics at our institution since</span></div>
-    <div class="stat"><strong>5</strong><span>Competition awards in 2026</span></div>
-    <div class="stat"><strong>9</strong><span>Trainees in our first graduating cohort</span></div>
-    <div class="stat"><strong>1</strong><span>Research paper under review</span></div>
-  </div>
+</style></head><body><div class="sitebar"><a href="../../">&larr; JNNP Robotics Innovators</a><a class="dl" href="JNNP_Robotics_Newsletter_Issue02.pdf">Download PDF</a></div><section class="page">
+<div class="mast"><img src="img/logo.jpg">
+ <div><div class="name">JNNP Robotics <span>Innovators</span></div><div class="sub">Club Newsletter · Jeremiah Nyaga National Polytechnic</div></div>
+ <div class="issue">ISSUE<b>02</b>December 2026</div></div>
+<div class="hero"><img src="img/tech_eval.jpg">
+ <div class="ov"><span class="tag">ROBOTICS DOJO 2026</span>
+ <h1>Top of the semi-autonomous table in our first Grand Competition</h1>
+ <div class="lede">The only TVET team in the field, Team 6 took on universities at JKUAT with a robot that maps, sees and sorts waste, and finished with the highest score in its category.</div></div></div>
+<div class="stats">
+ <div class="stat"><div class="n">1st</div><div class="l">Semi-autonomous category, Robotics Dojo 2026</div></div>
+ <div class="stat"><div class="n">2nd</div><div class="l">Overall, RoboCon Kenya 2026</div></div>
+ <div class="stat"><div class="n">3rd</div><div class="l">KATTI Mt Kenya Regional Robotics Skills 2026</div></div>
+ <div class="stat"><div class="n">8</div><div class="l">Trainees graduated in our first cohort</div></div>
+ <div class="stat"><div class="n">1</div><div class="l">Journal paper submitted for review</div></div>
+</div>
+<div class="coverbody">
+ <div><div class="kicker">From the coordinator</div>
+ <h3 style="font-size:13pt;margin-top:1.5mm">A year of firsts</h3>
+ <p>When we started the JNNP Robotics Innovators Club in 2025, our aim was simple: give our trainees the chance to build real machines and to stand alongside the best. One year on, we have graduated our first cohort, won and placed at regional and national competitions, and taken our own autonomous robot to Robotics Dojo 2026 at JKUAT.</p>
+ <p>None of this happened by accident. It came from long evenings in the workshop, a robot rebuilt from scratch only weeks before the competition, and trainees who kept going when things broke. Thank you to the Chief Principal and the administration for their support, and to everyone who believed in us.</p>
+ <div class="sig"><b>Mr. Francisco Mbugua Ngigi</b><br>Robotics and Assistant Research Coordinator</div></div>
+ <div><div class="kicker">In this issue</div>
+ <ul class="toc" style="margin-top:2mm">
+  <li><span>Inside Robotics Dojo 2026</span><b>2</b></li>
+  <li><span>How the robot works</span><b>2</b></li>
+  <li><span>The results in numbers</span><b>2</b></li>
+  <li><span>Our first graduates</span><b>3</b></li>
+  <li><span>2026 achievements</span><b>3</b></li>
+  <li><span>Research corner: a sharper map</span><b>3</b></li>
+  <li><span>Looking ahead to 2027</span><b>4</b></li>
+  <li><span>Join the club</span><b>4</b></li></ul>
+ <figure style="margin-top:3.5mm"><img src="img/robot2.jpg" style="height:36mm"><figcaption><b>The Team 6 robot</b> during testing at the JNNP workshop.</figcaption></figure></div>
+</div>
+<div class="foot"><span>Issue 02 · December 2026 · Jeremiah Nyaga National Polytechnic</span><span>Invent · Innovate · Automate · Dominate &nbsp;|&nbsp; 1</span></div></section><section class="page">
+<div class="topbar"><span>JNNP Robotics Innovators Club · <span class="t">Newsletter</span></span><span>Robotics Dojo 2026</span></div><div class="runhead"></div>
+<div class="pad">
+<div class="kicker" style="margin-top:5mm">Feature</div>
+<h2 class="sec" style="margin-top:1mm">Inside Robotics Dojo 2026</h2>
+<div class="dek">Two months of training, one rebuilt robot and a field built around one theme: autonomous waste detection, collection and disposal.</div>
+<div class="cols2">
+<p>Robotics Dojo 2026 challenged teams to build a robot that can find waste, recognise what it is, and carry it to the right place on its own. JNNP entered as <b>Team 6</b>, the only TVET institution in a field of university teams. For two months before the competition, the Robotics Dojo team trained our trainees, with progress reviewed every Friday.</p>
+<p>The October mini competition taught us hard lessons. The first robot, on a steel base, was too heavy and its turns were unreliable. So the team took it apart and rebuilt it from scratch on a light acrylic base: from 4 kg down to 2 kg, one battery instead of two, and a cleaner layout for the electronics.</p>
+<figure><img src="img/poster_pres.jpg" style="height:36mm"><figcaption><b>Technical evaluation, 23 November.</b> Team leader Jane Kabuchi Maina explains the design from the team poster, with Mr. Ngigi and Munyao Nthenya.</figcaption></figure>
+<p>At the technical evaluation on 23 November, the whole team presented together. <b>Jane Kabuchi Maina</b> led on software and the poster, <b>Andrew Munyao Nthenya</b> on hardware, and <b>Mr. Ngigi</b> on electronics and documentation. On competition day, 24 November, <b>Ephantus Kariuki Kihara</b> operated the robot on the field.</p>
+<div class="pull">“The only TVET team in the competition, and first in our category.”</div>
+<p>Parts of our run were driven by teleoperation, which placed us in the semi-autonomous category. There, Team 6 recorded the highest score, while three of the six teams in the category ran out of time. The awards went to fully autonomous robots, which shows clearly where we go next.</p>
+<figure><img src="img/field.jpg" style="height:27mm;object-position:center 30%"><figcaption><b>The game field at JKUAT:</b> walls, sand, grass and obstacles for the robots to navigate.</figcaption></figure>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:1mm">
+ <div class="box"><h3>How the robot works</h3>
+ <ul class="clean">
+  <li><span class="num">01</span><span><b>It maps.</b> A spinning laser scanner (LiDAR) and a small gyroscope build a map of the field.</span></li>
+  <li><span class="num">02</span><span><b>It sees.</b> A camera and an AI model trained on 9,670 images recognise plastic, metal and organic waste.</span></li>
+  <li><span class="num">03</span><span><b>It thinks.</b> A Raspberry Pi 4 running ROS 2 plans; an Arduino Mega drives the four motors.</span></li>
+  <li><span class="num">04</span><span><b>It delivers.</b> A servo lifts and tips the bin, carrying up to 0.5 kg.</span></li></ul></div>
+ <div class="box"><h3>The results in numbers</h3>
+  <div style="font-size:8pt;color:var(--ink2);margin-bottom:1mm"><b style="color:var(--ink)">Game score</b>, semi-autonomous category</div><div class="bars"><div class="row me"><span>JNNP (Team 6)</span><div class="track"><div class="fill" style="width:88.6%"></div></div><span class="v">31</span></div><div class="row"><span>Limit Breakers</span><div class="track"><div class="fill" style="width:80.0%"></div></div><span class="v">28</span></div><div class="row"><span>TetsuZakura Knights</span><div class="track"><div class="fill" style="width:62.9%"></div></div><span class="v">22</span></div><div class="row"><span>Saifee Robotics</span><div class="track"><div class="fill" style="width:51.4%"></div></div><span class="v">18</span></div><div class="row"><span>Zingira</span><div class="track"><div class="fill" style="width:17.1%"></div></div><span class="v">6</span></div><div class="row"><span>Asterix</span><div class="track"><div class="fill" style="width:11.4%"></div></div><span class="v">4</span></div></div>
+  <div style="font-size:8pt;color:var(--ink2);margin:2.5mm 0 1mm"><b style="color:var(--ink)">Technical evaluation</b>, all teams (out of 50)</div><div class="bars"><div class="row"><span>Eigen</span><div class="track"><div class="fill" style="width:91.0%"></div></div><span class="v">45.5</span></div><div class="row"><span>TetsuZakura Knights</span><div class="track"><div class="fill" style="width:84.0%"></div></div><span class="v">42</span></div><div class="row"><span>Asterix</span><div class="track"><div class="fill" style="width:70.0%"></div></div><span class="v">35</span></div><div class="row"><span>Auracle</span><div class="track"><div class="fill" style="width:70.0%"></div></div><span class="v">35</span></div><div class="row"><span>NOMAD</span><div class="track"><div class="fill" style="width:68.0%"></div></div><span class="v">34</span></div><div class="row me"><span>JNNP (Team 6)</span><div class="track"><div class="fill" style="width:65.0%"></div></div><span class="v">32.5</span></div><div class="row"><span>Zingira</span><div class="track"><div class="fill" style="width:65.0%"></div></div><span class="v">32.5</span></div><div class="row"><span>Malkiabots</span><div class="track"><div class="fill" style="width:64.0%"></div></div><span class="v">32</span></div><div class="row"><span>Limit Breakers</span><div class="track"><div class="fill" style="width:62.0%"></div></div><span class="v">31</span></div><div class="row"><span>Saifee Robotics</span><div class="track"><div class="fill" style="width:57.0%"></div></div><span class="v">28.5</span></div></div>
+  <div style="font-size:7pt;color:var(--ink2);margin-top:1.5mm">Source: official Robotics Dojo 2026 results.</div></div>
+</div></div>
+<div class="foot"><span>Issue 02 · December 2026 · Jeremiah Nyaga National Polytechnic</span><span>Invent · Innovate · Automate · Dominate &nbsp;|&nbsp; 2</span></div></section><section class="page">
+<div class="topbar"><span>JNNP Robotics Innovators Club · <span class="t">Newsletter</span></span><span>Club life · Achievements · Research</span></div><div class="runhead"></div>
+<div class="pad">
+<div class="kicker" style="margin-top:5mm">Club life</div>
+<h2 class="sec" style="margin-top:1mm">Our first graduates</h2>
+<div class="dek">On 10 November 2026 the club marked its first anniversary by awarding certificates to its first cohort of eight trainees.</div>
+<div style="display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:3mm">
+ <figure><img src="img/cert1.jpg" style="height:41mm"></figure>
+ <figure><img src="img/cert2.jpg" style="height:41mm"></figure>
+ <figure><img src="img/group1.jpg" style="height:41mm"></figure></div>
+<figcaption style="margin:-1.5mm 0 3mm"><b>First anniversary, 10 November 2026.</b> Trainees receive their certificates after a year of training in electronics, programming and robotics.</figcaption>
+<p>Each graduate completed hands-on training in electronics, programming, sensors and robot building. Several of them now help to guide the next group, which is how a club becomes a tradition.</p>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7mm;margin-top:3mm">
+ <div><h3 style="font-size:13pt">2026 achievements</h3>
+ <table class="res"><tr><th>Competition</th><th>Result</th></tr>
+  <tr><td>Robotics Dojo 2026, JKUAT</td><td class="r">1st, semi-autonomous</td></tr>
+  <tr><td>RoboCon Kenya 2026</td><td class="r">2nd overall</td></tr>
+  <tr><td>KATTI Mt Kenya Regional Robotics Skills Competition</td><td class="r">3rd place</td></tr>
+  <tr><td>KATTI Mt Kenya East Regional TVET Fair</td><td class="r">Overall winners, Electrical Engineering and Electronics</td></tr>
+  <tr><td>Robotics Dojo mini competition, October</td><td class="r">10th</td></tr></table>
+ <p style="font-size:8.2pt;margin:1.5mm 0 2.5mm;color:var(--ink2);font-family:'Inter'">Our electronics entry at the regional TVET fair qualified for the national level.</p>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm"><figure><img src="img/robocon.jpg" style="height:54mm;object-position:center 30%"><figcaption><b>RoboCon Kenya 2026, 2nd overall.</b> From left: Mr. Ngigi, Jane Kabuchi Maina and Morris, with a guest (right), first-place winner in the individual category.</figcaption></figure><figure><img src="img/tvet_fair.jpg" style="height:54mm;object-position:center 25%"><figcaption><b>KATTI Mt Kenya East TVET Fair:</b> Symon Katuta (left) and Andrew Munyao Nthenya with the overall winner trophies in Electrical Engineering and Electronics.</figcaption></figure></div></div>
+ <div><div class="box"><div class="kicker">Research corner</div><h3 style="font-size:12.5pt;margin-top:1mm">A KES 500 sensor, a much sharper map</h3>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:2.5mm">
+  <figure><img src="img/map_before.jpg" style="height:43mm;object-fit:cover;object-position:center"><figcaption><b>Before:</b> wheels only, walls repeat and rotate.</figcaption></figure>
+  <figure><img src="img/map_after.jpg" style="height:43mm;object-fit:contain;background:#6f8a85"><figcaption><b>After:</b> with the gyro, one clean map of the whole field.</figcaption></figure></div>
+ <p style="font-size:9pt;margin-bottom:0">Our robot slid during turns, so its map came out as a tangle. Adding a low-cost MPU6050 gyroscope fixed it. The team wrote up the result as a research paper, now submitted to the <i>Journal of Sustainable Research in Engineering</i> at JKUAT, the club's first journal submission.</p></div>
+ <figure style="margin-top:4mm"><img src="img/tvet_award.jpg" style="height:47mm;object-position:55% 45%"><figcaption><b>Receiving the Electronics overall winner trophy.</b> From left: Symon Katuta, Jane Kabuchi Maina and Madam Muli, HOD Electrical and Electronic Engineering.</figcaption></figure></div>
 </div>
 
-<section id="about">
-  <div class="wrap two">
-    <div>
-      <span class="mono eyebrow">About us</span>
-      <h2>Hands-on engineering, from idea to working robot</h2>
-      <p class="lead">The JNNP Robotics Innovators Club was launched in November 2025 to give trainees real experience in designing, building and competing with robots. Members learn by doing: mechanical design, electronics, embedded firmware, computer vision and autonomous navigation.</p>
-      <p class="lead" style="margin-top:14px">The club runs under the JNNP Research Office, with the Chief Principal as patron.</p>
-      <div class="pill-row">
-        <span class="pill">Robotics</span><span class="pill">Artificial intelligence</span><span class="pill">IoT</span><span class="pill">Embedded systems</span><span class="pill">CAD &amp; 3D design</span><span class="pill">ROS 2</span>
-      </div>
-    </div>
-    <div>
-      <span class="mono eyebrow">Our journey</span>
-      <ul class="timeline">
-        <li><span class="yr">2008</span><h3>Robotics begins</h3><p>Robotics is introduced at the then Rwika Technical Institute, with its first countrywide competition at the Bomas of Kenya.</p></li>
-        <li><span class="yr">2019</span><h3>On the national stage</h3><p>3rd at the TVET competitions in Mombasa and 2nd at the NACOSTI competition at KICC, earning a learning trip to Japan.</p></li>
-        <li><span class="yr">Nov 2025</span><h3>Club launched</h3><p>The JNNP Robotics Innovators Club is founded at Jeremiah Nyaga National Polytechnic.</p></li>
-        <li><span class="yr">2026</span><h3>A record year</h3><p>Five competition awards, an autonomous ROS 2 robot, and our first cohort of nine trainees graduating at the club's first anniversary.</p></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="achievements" class="ach">
-  <div class="wrap">
-    <span class="mono eyebrow">Achievements 2026</span>
-    <h2>Proud results this year</h2>
-    <p class="lead">Our trainees competed against universities and polytechnics across the region and the country.</p>
-    <div class="ach-grid">
-      <div class="ach-card top"><div class="rank"><em>1st</em> place</div><div class="what">Semi-autonomous navigation</div><div class="where">Robotics Dojo 2026 · JKUAT</div></div>
-      <div class="ach-card"><div class="rank"><em>2nd</em> overall</div><div class="what">RoboCon Kenya 2026</div><div class="where">National robotics competition</div></div>
-      <div class="ach-card"><div class="rank">Overall <em>winners</em></div><div class="what">Electrical Engineering &amp; Electronics</div><div class="where">KATTI Mt Kenya East Regional TVET Fair 2026 · qualified for nationals</div></div>
-      <div class="ach-card"><div class="rank"><em>3rd</em> place</div><div class="what">Robotics Skills Competition</div><div class="where">KATTI Mt Kenya Regional 2026</div></div>
-      <div class="ach-card"><div class="rank"><em>1st</em> place</div><div class="what">Electronics category</div><div class="where">KATTI Mt Kenya East Skills Competition · May 2026</div></div>
-      <div class="ach-card"><div class="rank"><em>Research</em></div><div class="what">Autonomous waste management robot</div><div class="where">Paper submitted to the Journal of Sustainable Research in Engineering, JKUAT</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="wrap">
-    <span class="mono eyebrow">Featured project</span>
-    <h2>Autonomous waste-sorting robot</h2>
-    <div class="feature">
-      <img src="assets/img/team-judging.jpg" alt="The team presenting the robot to the judges at Robotics Dojo 2026">
-      <div>
-        <p class="lead">Built for Robotics Dojo 2026, our robot reads the type of waste from a screen with AI, maps its field with LiDAR and drives itself to the right station, where it tips its bin to unload.</p>
-        <div class="chips">
-          <span class="chip">ROS 2 Jazzy</span><span class="chip">Raspberry Pi 4</span><span class="chip">Arduino Mega</span><span class="chip">RPLIDAR A1M8</span><span class="chip">SLAM Toolbox</span><span class="chip">Nav2</span><span class="chip">YOLO + ONNX</span><span class="chip">Gazebo</span>
-        </div>
-        <div class="btns" style="margin-top:0">
-          <a class="btn btn-primary" href="https://www.hackster.io/jnnp-robotics-innovators/autonomous-waste-sorting-robot-with-ros-2-lidar-and-ai-7611e7" target="_blank" rel="noopener">Read the full build</a>
-          <a class="btn btn-dark" href="https://github.com/jnnproboticsinnovators/jnnp-robodojo-robot" target="_blank" rel="noopener">View the code</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="journey">
-      <div class="step"><img src="assets/img/prototype-carton.jpg" alt="Carton prototype of the robot" loading="lazy"><div><span class="mono n">01 · Idea</span><p>A carton prototype to test the shape and layout.</p></div></div>
-      <div class="step"><img src="assets/img/build-base.jpg" alt="Drive base with battery and electronics" loading="lazy"><div><span class="mono n">02 · Build</span><p>The drive base with four motors, battery and electronics.</p></div></div>
-      <div class="step"><img src="assets/img/bin-tipping.jpg" alt="Robot with its bin raised" loading="lazy"><div><span class="mono n">03 · Mechanism</span><p>A servo-driven lift-and-dump bin at the rear.</p></div></div>
-      <div class="step"><img src="assets/img/slam-map.png" alt="SLAM map of the practice field" loading="lazy"><div><span class="mono n">04 · Mapping</span><p>A clean map of the field from LiDAR and gyro-assisted SLAM.</p></div></div>
-      <div class="step"><img src="assets/img/ai-detection.jpg" alt="AI detecting organic waste on a tablet screen" loading="lazy"><div><span class="mono n">05 · AI</span><p>Our YOLO model reads the waste type shown on the screen.</p></div></div>
-      <div class="step"><img src="assets/img/competition-field.jpg" alt="The robot on the competition field" loading="lazy"><div><span class="mono n">06 · Competition</span><p>Navigating the Robotics Dojo 2026 field at JKUAT.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="next" style="padding-top:0">
-  <div class="wrap">
-    <span class="mono eyebrow">Looking ahead to 2027</span>
-    <h2>What we're working towards</h2>
-    <div class="next-grid">
-      <div class="next"><div class="ic">🛸</div><h3>A drone</h3><p>Designing and building our own drone platform.</p></div>
-      <div class="next"><div class="ic">🦯</div><h3>Smart blind stick</h3><p>Assistive technology that helps visually impaired people move safely.</p></div>
-      <div class="next"><div class="ic">🔐</div><h3>Biometric system</h3><p>A secure identification system built by our trainees.</p></div>
-      <div class="next"><div class="ic">📄</div><h3>Research &amp; patents</h3><p>Publishing our research and protecting our innovations.</p></div>
-      <div class="next"><div class="ic">🌍</div><h3>Competing abroad</h3><p>Taking our robots to international competitions.</p></div>
-      <div class="next"><div class="ic">🧩</div><h3>Training</h3><p>Robotics and PCB design training, workshops and conferences.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="team" style="padding-top:0">
-  <div class="wrap">
-    <span class="mono eyebrow">Our team</span>
-    <h2>The people behind the club</h2>
-    <div class="lead-row">
-      <div class="person"><div class="av">SM</div><div><h3>Mr. Silvano Muriithi</h3><p>Patron · Chief Principal, JNNP</p></div></div>
-      <div class="person"><div class="av">FN</div><div><h3>Francisco Mbugua Ngigi</h3><p>Robotics Coordinator &amp; Trainer</p></div></div>
-    </div>
-    <div class="team-grid">
-      <div class="person"><div class="av">JM</div><h3>Jane Maina</h3><p>Chairperson</p></div>
-      <div class="person"><div class="av">JK</div><h3>Joseph Karani</h3><p>Secretary</p></div>
-      <div class="person"><div class="av">AM</div><h3>Andrew Munyao Nthenya</h3><p>Treasurer</p></div>
-      <div class="person"><div class="av">SK</div><h3>Symon Katuta</h3><p>Acting Project Manager</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="publications" style="padding-top:0">
-  <div class="wrap">
-    <span class="mono eyebrow">Publications</span>
-    <h2>Read about our work</h2>
-    <div class="pub-grid">
-      <!-- When the newsletter is ready: change href="#" to its link, and change the tag to: <span class="tag live">Out now</span> -->
-      <div class="pub"><span class="tag">Coming soon</span><h3>Club Newsletter · Issue 1</h3><p>News, projects and highlights from the JNNP Robotics Innovators Club.</p><a class="more" href="#">Read the newsletter →</a></div>
-      <!-- When the magazine is ready: change href="#" to its link, and change the tag to: <span class="tag live">Out now</span> -->
-      <div class="pub"><span class="tag">Coming soon</span><h3>INNOVATORS · Club Magazine 2025/2026</h3><p>Our first year in pictures and stories, from the club launch to the 2026 competitions.</p><a class="more" href="#">Read the magazine →</a></div>
-    </div>
-    <span class="mono eyebrow" style="margin-top:40px">Friends &amp; partners</span>
-    <div class="partners" style="margin-top:8px">
-      <div class="partner"><strong>Robotics Dojo</strong><span>Training and the 2026 autonomous robot competition</span></div>
-      <div class="partner"><strong>TME</strong><span>Partner for TME Day, IoT Day and Arduino Day</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="join" style="padding-top:0">
-  <div class="wrap">
-    <div class="join">
-      <div>
-        <span class="mono eyebrow" style="color:#cfe0ff">Join us</span>
-        <h2>Want to build robots with us?</h2>
-        <p>JNNP trainees from any department are welcome. Fill in our short expression-of-interest form, and we'll get in touch.</p>
-      </div>
-      <div class="btns" style="margin:0">
-        <a class="btn btn-primary" href="https://forms.gle/sgBzbxpK1oHfZEqYA" target="_blank" rel="noopener">Apply to join →</a>
-        <a class="btn btn-ghost" href="mailto:jnnproboticsinnovators@gmail.com">Email us</a>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <div>
-      <strong style="color:#fff;font-family:'Space Grotesk',Inter,system-ui,sans-serif">JNNP Robotics Innovators Club</strong><br>
-      Jeremiah Nyaga National Polytechnic · Embu, Kenya<br>
-      <a href="mailto:jnnproboticsinnovators@gmail.com" style="color:#dbe3f3;margin:0">jnnproboticsinnovators@gmail.com</a><br>
-      <span class="mono" style="font-size:12px">Invent · Innovate · Automate · Dominate</span>
-    </div>
-    <div>
-      <a href="https://www.hackster.io/jnnp-robotics-innovators" target="_blank" rel="noopener">Hackster</a>
-      <a href="https://github.com/jnnproboticsinnovators" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.youtube.com/@jnnproboticsinnovators_1" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.tiktok.com/@jnnp.robotics.inn" target="_blank" rel="noopener">TikTok</a>
-      <a href="mailto:jnnproboticsinnovators@gmail.com">Email</a>
-      <br><small>© 2026 JNNP Robotics Innovators Club</small>
-    </div>
-  </div>
-</footer>
-</body>
-</html>
+</div>
+<div class="foot"><span>Issue 02 · December 2026 · Jeremiah Nyaga National Polytechnic</span><span>Invent · Innovate · Automate · Dominate &nbsp;|&nbsp; 3</span></div></section><section class="page">
+<div class="topbar"><span>JNNP Robotics Innovators Club · <span class="t">Newsletter</span></span><span>What's next</span></div><div class="runhead"></div>
+<div class="pad">
+<div class="kicker" style="margin-top:5mm">What's next</div>
+<h2 class="sec" style="margin-top:1mm">Looking ahead to 2027</h2>
+<div class="dek">From competing to hosting: the club's plans for its second year.</div>
+<div style="display:grid;grid-template-columns:1.15fr 1fr;gap:7mm">
+ <div>
+ <h3>The Smart Bin Challenge (proposed)</h3>
+ <p>Building on the Robotics Dojo theme, the club has proposed a JNNP-hosted challenge for TVET institutions. It is built around smart bins and autonomous waste-collecting robots. A concept note, rulebook, field design and budget have been prepared for the administration's consideration.</p>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm">
+  <figure><img src="img/run.jpg" style="height:30mm"><figcaption>Team 6's robot on the Grand Competition field, 24 November.</figcaption></figure>
+  <figure><img src="img/laptop.jpg" style="height:30mm"><figcaption>Programming and testing, a big part of every week.</figcaption></figure></div>
+ </div>
+ <div>
+ <h3>Our 2027 goals</h3>
+ <ul class="clean">
+  <li><span class="num">01</span><span><b>Full autonomy:</b> a robot that completes the whole task with no human control</span></li>
+  <li><span class="num">02</span><span><b>Biometric system:</b> secure identification using fingerprints</span></li>
+  <li><span class="num">03</span><span><b>Smart blind stick:</b> obstacle-sensing support for visually impaired users</span></li>
+  <li><span class="num">04</span><span><b>Drone:</b> design and test in simulation first, then a physical build</span></li>
+  <li><span class="num">05</span><span><b>Research:</b> more research papers, and explore patents</span></li>
+  <li><span class="num">06</span><span><b>Skills:</b> PCB design and robotics training, and conferences</span></li>
+  <li><span class="num">07</span><span><b>Reach:</b> explore competing abroad</span></li></ul>
+ <h3 style="margin-top:4mm">Partners and supporters</h3>
+ <p style="font-size:9.2pt">We are grateful for the support of the JNNP administration and Research Office, the Robotics Dojo team at JKUAT, and TME. JNNP has also accepted research partnerships with Gifu University (Japan) and TH Wildau (Germany), which open new doors for our trainees.</p>
+ </div>
+</div>
+<div style="height:3mm"></div>
+<div class="join">
+ <div><h3>Join the club in 2027</h3>
+ <p>We are recruiting our 2027 cohort. If you are curious about robots, electronics, coding or design, there is a place for you, from any JNNP department.</p>
+ <span class="pill">Free to join</span><span class="pill">All departments</span><span class="pill">Women and men equally welcome</span>
+ <p style="margin-top:1mm"><b style="color:#fff">Apply now:</b> scan the code or fill in the expression-of-interest form at <b style="color:var(--lime)">forms.gle/sgBzbxpK1oHfZEqYA</b></p>
+ <p><b style="color:#fff">New: our club website is live</b> at <b style="color:var(--lime)">jnnproboticsinnovators.github.io</b>, with this newsletter, our projects, code and how to join.</p>
+ <p>Questions: the Robotics Coordinator, JNNP Research Office · jnnproboticsinnovators@gmail.com</p></div>
+ <div style="text-align:center"><img src="img/qr_form.png" style="border:2.5px solid var(--lime)"><div style="font-size:7.5pt;color:#fff;font-weight:700;margin-top:1mm">Scan to apply</div></div>
+ <div style="text-align:center"><img src="img/qr_site.png"><div style="font-size:7pt;color:#b9c6da;margin-top:1mm">Our new website</div></div>
+ <div style="text-align:center"><img src="img/qr_hackster.png"><div style="font-size:7pt;color:#b9c6da;margin-top:1mm">Robot build on Hackster</div></div>
+</div></div>
+<div class="foot"><span>Issue 02 · December 2026 · Jeremiah Nyaga National Polytechnic</span><span>Invent · Innovate · Automate · Dominate &nbsp;|&nbsp; 4</span></div></section></body></html>
